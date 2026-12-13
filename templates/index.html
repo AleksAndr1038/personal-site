@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
+  <meta name="theme-color" content="#080a09">
+  <meta name="description" content="Личная страница Александра Смоликова, студента программной инженерии СПбГУ. Увлечения, технологии, проекты и контакты.">
+  <title>Александр Смоликов — личная страница</title>
+  <link rel="stylesheet" href="/static/bootstrap.min.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <script defer src="/static/portfolio.js"></script>
+</head>
+<body class="portfolio" id="top">
+  <a class="skip" href="#main">Перейти к содержимому</a>
+  <header class="site-header container">
+    <nav class="site-nav d-flex justify-content-between align-items-center" aria-label="Основная навигация">
+      <a class="brand" href="#top"><span>λ</span> SMOLIKOV</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="sections" hidden>
+        <svg class="icon" aria-hidden="true"><use href="/static/icons.svg#menu"/></svg> Меню
+      </button>
+      <div class="nav-links" id="sections">
+        <a href="#about">Обо мне</a>
+        <a href="#stack">Стек</a>
+        <a href="#interests">Интересы</a>
+        <a href="#projects">Проекты</a>
+        <a class="login-link" href="/login" target="_top"><span class="ya-logo" aria-hidden="true">Я</span>Войти через Яндекс</a>
+        <a class="contact-nav" href="#contacts">Контакты</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero container" aria-labelledby="name">
+      <div class="row align-items-center hero-row">
+        <div class="col-md-7 hero-copy">
+          <p class="eyebrow hero-label">Личная страница <span>/</span> Студент СПбГУ</p>
+          <h1 id="name">Александр<br><span>Смоликов</span></h1>
+          <div class="type-line">
+            <span class="type-prompt" aria-hidden="true">&gt;</span>
+            <span class="visually-hidden">Изучаю программную инженерию</span>
+            <span id="typed" aria-hidden="true">Изучаю программную инженерию</span>
+          </div>
+          <p class="hero-description">Увлекаюсь функциональным программированием, музыкой, играми и шахматами.</p>
+          <div class="hero-actions d-flex flex-wrap">
+            <a class="btn btn-accent" href="#projects">Мои проекты</a>
+            <a class="btn btn-outline" id="github" href="https://github.com/AleksAndr1038" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true"><use href="/static/icons.svg#github"/></svg>GitHub
+            </a>
+            <button type="button" class="btn btn-outline terminal-launch" aria-haspopup="dialog" aria-controls="terminal" aria-keyshortcuts="/" hidden>
+              <svg class="icon" aria-hidden="true"><use href="/static/icons.svg#term"/></svg>Терминал<kbd aria-hidden="true">/</kbd>
+            </button>
+          </div>
+        </div>
+        <div class="col-md-5 hero-art">
+          <figure class="portrait-wrap">
+            <img src="/static/portrait.png" alt="Александр Смоликов за столиком в кафе" width="960" height="1280" fetchpriority="high">
+            <figcaption>Смоликов Александр Артурович</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="hero-bottom d-flex justify-content-between align-items-center">
+        <span>Код. Музыка. Следующий ход.</span>
+        <a href="#about">Узнать больше</a>
+      </div>
+    </section>
+
+    <section id="about" class="section container" aria-labelledby="bio-title">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <p class="eyebrow">01 / Обо мне</p>
+          <h2 id="bio-title">Учусь<br>Исследую<br><span class="muted">Создаю</span></h2>
+        </div>
+        <div class="col-md-8">
+          <p class="lead-text">Я Александр, студент Санкт-Петербургского государственного университета. Учусь на математико-механическом факультете по направлению «Программная инженерия».</p>
+          <p class="body-text">Мне интересно функциональное программирование. Один из моих проектов — pool-аллокатор на Clash. Вне учёбы увлекаюсь музыкой, компьютерными играми и шахматами.</p>
+          <div class="education d-flex">
+            <svg class="icon" aria-hidden="true"><use href="/static/icons.svg#university"/></svg>
+            <div>
+              <h3><a class="text-link" id="university" href="https://spbu.ru/" target="_blank" rel="noopener noreferrer">Санкт-Петербургский государственный университет</a></h3>
+              <p>Математико-механический факультет</p>
+              <div class="study-links">
+                <a class="text-link" id="degree" href="https://se.math.spbu.ru/bachelor/software-engineering.html" target="_blank" rel="noopener noreferrer">Программная инженерия</a>
+                <a class="text-link" id="department" href="https://se.math.spbu.ru/" target="_blank" rel="noopener noreferrer">Кафедра системного программирования</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="stack" class="section container" aria-labelledby="stack-title">
+      <p class="eyebrow">02 / Навыки</p>
+      <h2 id="stack-title">Мой стек технологий</h2>
+      <div class="stack-table">
+        <div class="stack-row">
+          <h3>Языки</h3>
+          <ul class="stack-items">
+            <li class="tech tech-c"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#c"/></svg><span>C</span></li>
+            <li class="tech tech-python"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#python"/></svg><span>Python</span></li>
+            <li class="tech tech-haskell"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#haskell"/></svg><span>Haskell</span></li>
+            <li class="tech tech-scala"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#scala"/></svg><span>Scala</span></li>
+          </ul>
+        </div>
+        <div class="stack-row">
+          <h3>Технологии</h3>
+          <ul class="stack-items">
+            <li class="tech tech-flask"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#flask"/></svg><span>Flask</span></li>
+            <li class="tech tech-bootstrap"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#bootstrap"/></svg><span>Bootstrap</span></li>
+            <li class="tech tech-jetpackcompose"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#jetpackcompose"/></svg><span>Jetpack Compose</span></li>
+            <li class="tech tech-clash"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#clash"/></svg><span>Clash</span></li>
+          </ul>
+        </div>
+        <div class="stack-row">
+          <h3>Инструменты</h3>
+          <ul class="stack-items">
+            <li class="tech tech-git"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#git"/></svg><span>Git</span></li>
+            <li class="tech tech-linux"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#linux"/></svg><span>Linux</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="interests" class="section container" aria-labelledby="interests-title">
+      <p class="eyebrow">03 / Интересы</p>
+      <h2 id="interests-title">За пределами учёбы</h2>
+      <div class="row g-0 interests">
+        <article class="col-md-4 interest">
+          <svg class="icon interest-icon" aria-hidden="true"><use href="/static/icons.svg#headphones"/></svg>
+          <h3>Музыка</h3>
+          <p>Время для любимых звуков.</p>
+          <a class="hobby-link" id="spotify" href="https://open.spotify.com/playlist/6wlU3T775wKHLTlsoiXDDh?si=aa3fe46aa8a24395" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" aria-hidden="true"><use href="/static/icons.svg#spotify"/></svg>Мой плейлист в Spotify
+          </a>
+        </article>
+        <article class="col-md-4 interest">
+          <svg class="icon interest-icon" aria-hidden="true"><use href="/static/icons.svg#gamepad"/></svg>
+          <h3>Компьютерные игры</h3>
+          <p>Другие миры и новые задачи.</p>
+          <a class="hobby-link" id="steam" href="https://steamcommunity.com/my/" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" aria-hidden="true"><use href="/static/icons.svg#steam"/></svg>Открыть Steam
+          </a>
+        </article>
+        <article class="col-md-4 interest">
+          <svg class="icon interest-icon" aria-hidden="true"><use href="/static/icons.svg#knight"/></svg>
+          <h3>Шахматы</h3>
+          <p>Логика каждого следующего хода.</p>
+          <a class="hobby-link" id="chess" href="https://www.chess.com/member/S0tka_100" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" aria-hidden="true"><use href="/static/icons.svg#chessdotcom"/></svg>Мой профиль на Chess.com
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section container" aria-labelledby="projects-title">
+      <p class="eyebrow">04 / Проекты</p>
+      <h2 id="projects-title">От идеи к коду</h2>
+      <article class="project row g-0">
+        <div class="col-md-5 memory-graphic" aria-hidden="true">
+          <div class="code-caption">POOL ALLOCATOR</div>
+          <div class="memory-grid">
+            <i></i><i></i><i class="free"></i><i></i>
+            <i class="free"></i><i class="free"></i><i></i><i class="free"></i>
+            <i></i><i></i><i class="free"></i><i class="free"></i>
+          </div>
+          <div class="code-caption">Clash</div>
+        </div>
+        <div class="col-md-7 project-content">
+          <div class="d-flex flex-wrap gap-2 mb-4"><span class="badge">Clash</span><span class="badge">Функциональное программирование</span></div>
+          <h3>Pool-аллокатор на Clash</h3>
+          <p>Аллокатор делит память на блоки одинакового размера. При запросе он находит свободный блок, а после освобождения его можно использовать снова.</p>
+          <a class="project-link" id="repository" href="https://github.com/AleksAndr1038/PoolAllocator-on-Clash" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" aria-hidden="true"><use href="/static/icons.svg#github"/></svg>Посмотреть репозиторий
+          </a>
+        </div>
+      </article>
+    </section>
+
+    <section id="contacts" class="section container" aria-labelledby="contact-title">
+      <div class="contact-box">
+        <h2 class="eyebrow" id="contact-title">05 / Контакты</h2>
+        <div class="row g-4">
+          <div class="col-md-6"><a class="contact-link" href="https://github.com/AleksAndr1038" target="_blank" rel="noopener noreferrer">
+            <span><small>GitHub</small>@AleksAndr1038</span><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#github"/></svg></a>
+          </div>
+          <div class="col-md-6"><a class="contact-link" id="telegram" href="https://t.me/S0tka_100" target="_blank" rel="noopener noreferrer">
+            <span><small>Telegram</small>@S0tka_100</span><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#telegram"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="container d-flex justify-content-between flex-wrap gap-3"><span>© 2026 Александр Смоликов</span><a href="#top">Наверх</a></footer>
+
+  <dialog id="terminal" aria-labelledby="term-title">
+    <div class="terminal-window">
+      <div class="terminal-bar">
+        <svg class="icon" aria-hidden="true"><use href="/static/icons.svg#term"/></svg>
+        <h2 id="term-title">Терминал</h2>
+        <span class="terminal-path">alex@smolikov ~</span>
+        <button type="button" class="terminal-close" aria-label="Закрыть терминал" title="Закрыть (Esc)">
+          <svg class="icon" aria-hidden="true"><use href="/static/icons.svg#close"/></svg>
+        </button>
+      </div>
+      <div class="terminal-log" role="log" tabindex="0" aria-label="История терминала" aria-live="polite" aria-relevant="additions"></div>
+      <form class="terminal-form" autocomplete="off">
+        <label for="command" aria-hidden="true">~ $</label>
+        <input id="command" type="text" placeholder="Введи команду" aria-label="Команда терминала" maxlength="96" enterkeyhint="send" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
+        <button type="submit" class="run-command" aria-label="Выполнить команду" title="Выполнить (Enter)">
+          <svg class="icon" aria-hidden="true"><use href="/static/icons.svg#return"/></svg>
+        </button>
+      </form>
+      <div class="terminal-shortcuts" role="group" aria-label="Быстрые команды">
+        <button type="button">help</button><button type="button">whoami</button>
+        <button type="button">stack</button><button type="button">projects</button>
+        <button type="button">links</button><button type="button">contacts</button>
+        <button type="button">clear</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#080a09" />
+    <title>Вход — Александр Смоликов</title>
+    <link rel="stylesheet" href="/static/bootstrap.min.css" />
+    <link rel="stylesheet" href="/static/style.css" />
+    <link rel="stylesheet" href="/static/eye.css" />
+  </head>
+  <body class="login-page">
+    <header class="container">
+      <nav
+        class="site-nav d-flex justify-content-between align-items-center"
+        aria-label="Навигация"
+      >
+        <a href="/" class="brand"><span>λ</span> SMOLIKOV</a>
+        <a class="back-home" href="/">На главную</a>
+      </nav>
+    </header>
+    <main class="container">
+      <div class="login-layout row align-items-center gy-4">
+        <div class="col-lg-6">
+          <p class="eyebrow">По ту сторону экрана</p>
+          <h1>ОДИН ВХОД<br /><span>НОВЫЙ ВЗГЛЯД</span></h1>
+        </div>
+        <div class="col-lg-6">
+          <section class="login-card" aria-labelledby="login-title">
+            <h2 id="login-title">Вход через Яндекс</h2>
+            {% if error %}
+            <p role="alert" class="error-message">{{ error }}</p>
+            {% endif %} {% if configured %}
+            <a class="yandex-button" href="/auth/yandex" target="_top"
+              >Войти с Яндекс ID</a
+            >
+            {% elif local_setup %}
+            <form
+              action="/auth/yandex"
+              method="post"
+              target="_top"
+              class="setup-form"
+            >
+              <p class="muted">
+                В настройках
+                <a
+                  href="https://oauth.yandex.ru/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >приложения Яндекс ID</a
+                >
+                добавь этот адрес в Redirect URI и разреши доступ к имени и
+                логину.
+              </p>
+              <code class="callback-url" dir="ltr">{{ redirect_uri }}</code>
+              <input type="hidden" name="setup_csrf" value="{{ setup_csrf }}" />
+              <label for="client-id">Публичный ClientID приложения</label>
+              <input
+                id="client-id"
+                type="text"
+                name="client_id"
+                required
+                minlength="8"
+                maxlength="128"
+                pattern="[A-Za-z0-9_\-]{8,128}"
+                autocomplete="off"
+                autocapitalize="off"
+                spellcheck="false"
+                placeholder="Вставь ClientID"
+              />
+              <button type="submit" class="yandex-button">
+                <span class="ya" aria-hidden="true">Я</span>Войти с Яндекс ID
+              </button>
+            </form>
+            {% else %}
+            <p class="setup-message">
+              Владельцу сайта нужно указать YANDEX_CLIENT_ID в настройках
+              сервера.
+            </p>
+            {% endif %}
+            <p class="privacy-note">
+              Пароль вводится только на сайте Яндекса. Имя из профиля появится в
+              приветствии.
+            </p>
+          </section>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
